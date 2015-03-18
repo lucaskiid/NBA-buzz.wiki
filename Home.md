@@ -1,0 +1,1 @@
+Welcome to the NBA-buzz wiki! we are NCHU ENVE students.there r handsometofu(captain) lucaskiid Yuan-Tsai  in this repository.we try to predict "the NBA CHAMP." by write a program in this semester.LOL............."NO GAME NO LIFE" BY NBA BUZZ
